@@ -29,8 +29,13 @@
 
 ## Файл задания на раскрой
 
-- Аналог TFNesting (или прямо он сам?)
+
+- Аналог TFNesting (или прямо он сам?) [пример][tfnest-1], [пример][tfnest-2], [пример][tfnest-3]
 - XML допустим
+
+[tfnest-1]: https://rawgit.com/ukoloff/dbs.js/xml/data/Nest01.tfnesting
+[tfnest-2]: https://rawgit.com/ukoloff/dbs.js/xml/data/Nest02.tfnesting
+[tfnest-3]: https://rawgit.com/ukoloff/dbs.js/xml/data/Nest03.tfnesting
 
 ## Технические вопросы
 
