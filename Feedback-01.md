@@ -37,6 +37,10 @@
 [tfnest-2]: https://rawgit.com/ukoloff/dbs.js/xml/data/Nest02.tfnesting
 [tfnest-3]: https://rawgit.com/ukoloff/dbs.js/xml/data/Nest03.tfnesting
 
+## Проблемные DXF
+[Такой](https://rawgit.com/ukoloff/dbs.js/wiki/dbs/tflex.dxf),
+[сякой](https://rawgit.com/ukoloff/dbs.js/wiki/dbs/Karta2.dxf)
+
 ## Технические вопросы
 
 - Git: Почему не используем?
