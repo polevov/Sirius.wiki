@@ -38,8 +38,8 @@
 [tfnest-3]: https://rawgit.com/ukoloff/dbs.js/xml/data/Nest03.tfnesting
 
 ## Проблемные DXF
-[Такой](https://rawgit.com/ukoloff/dbs.js/wiki/dbs/tflex.dxf),
-[сякой](https://rawgit.com/ukoloff/dbs.js/wiki/dbs/Karta2.dxf)
+[Такой](https://github.com/ukoloff/dbs.js/wiki/dbs/tflex.dxf),
+[сякой](https://github.com/ukoloff/dbs.js/wiki/dbs/Karta2.dxf)
 
 ## Технические вопросы
 
