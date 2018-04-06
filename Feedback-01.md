@@ -485,7 +485,7 @@ Rotate:
 в 2018 они выглядят странновато)
 
 Ну то есть появится постоянная ссылка
-([пример](https://ci.appveyor.com/project/ukoloff/dbs-js)
+([пример](https://ci.appveyor.com/project/ukoloff/dbs-js),
 [другой - С++](https://ci.appveyor.com/project/ukoloff/nf4s)),
 в которую можно ткнуть,
 там будет написано:
