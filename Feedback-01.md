@@ -3,7 +3,7 @@
 - [Предыдущие заметки](2018)
 - [Крайняя сборка][beta]
 
-[beta]: https://www.dropbox.com/s/wrpgccqze202auj/Sirius.zip?dl=0
+[beta]: https://www.dropbox.com/s/zr40dqttdsqx2t0/Sirius.zip
 
 ## По поводу имени
 
