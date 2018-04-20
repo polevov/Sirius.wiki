@@ -2,6 +2,9 @@
 
 Разработка интегрированной САПР "Сириус".
 
+## Последняя сборка
+[Sirius.zip](https://ci.appveyor.com/project/polevov/sirius/build/artifacts)
+
 ## Описание формата DBS-файлов
 
 [Здесь](DBS)
